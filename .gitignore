@@ -1,0 +1,26 @@
+# ---- Secretos: nunca al repositorio ----
+intermediario/config.py
+*.pem
+!app-android/app/src/main/res/raw/intermediario_cert.pem
+arduino/**/arduino_secrets.h
+registro.log
+
+# ---- Python ----
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ---- Android ----
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ---- Sistema ----
+.DS_Store
+Thumbs.db

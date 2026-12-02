@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Reglas de red de la app:
+  1. cleartextTrafficPermitted="false": Android bloquea cualquier conexión http:// (sin cifrar).
+  2. trust-anchors: la app confía SOLO en el certificado de tu intermediario
+     (res/raw/intermediario_cert.pem). Ni siquiera confía en las autoridades del sistema:
+     si otro equipo se hace pasar por tu intermediario, la conexión falla.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="@raw/intermediario_cert" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
